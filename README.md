@@ -1,2 +1,2 @@
 # Pie-Chart
-This app introduces Pie Charts by allowing users to enter a label and value, then add them as animated chart segments. It includes input validation to prevent empty or invalid entries. Each slice is automatically assigned one of six predefined colours, creating a clear and visually engaging representation of the data.
+This application was an introduction application to using Pie charts. The user enters a label and a value to the textfields and then can add those values to a pie chart. There is error handling to notify the user if they haven't entered any data in the textfields or the incorrect data. The segments of the pie chart is animated and each segment is assigned a colour from a list. The list has six different colours.
